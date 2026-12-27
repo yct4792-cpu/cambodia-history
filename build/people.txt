@@ -1,0 +1,49 @@
+僧伽婆罗|Sanghapala|460|524|0|funan|扶南僧人，在梁朝建康译经多年。|A Funan monk who translated sutras at the Liang capital.
+曼陀罗仙|Mandrasena|||0|funan|503年携经像到梁朝的扶南僧人。|A Funan monk who brought texts and images to Liang in 503.
+那伽仙|Nagasena|||7|funan|484年受扶南王派遣使南齐。|Carried the Funan king's memorial to Qi in 484.
+康泰|Kang Tai|||9|funan|东吴使者，记述扶南见闻。|The Wu envoy who described Funan.
+耶若婆罗诃|Yajnavaraha|930|1000|1|angkor2|婆罗门学者、王师，营建女王宫。|Brahmin scholar and royal teacher who built Banteay Srei.
+阇耶罗阇提鞞王后|Queen Jayarajadevi|||6|j7|阇耶跋摩七世的王后，以虔诚著称。|Jayavarman VII's devout queen.
+因陀罗提鞞|Indradevi|||3|j7|王后与学者，撰写梵文碑铭颂妹。|Queen and scholar who wrote a Sanskrit inscription honouring her sister.
+周达观|Zhou Daguan|1266|1346|9|lateang|元朝使团成员，著《真腊风土记》。|Yuan envoy and author of A Record of Cambodia.
+达·克鲁斯|Gaspar da Cruz|1520|1570|9|longvek|最早记述柬埔寨的葡萄牙传教士之一。|An early Portuguese friar to describe Cambodia.
+亨利·穆奥|Henri Mouhot|1826|1861|9|angduong|博物学家，游记让吴哥在欧洲出名。|Naturalist whose journals made Angkor famous in Europe.
+博坎博|Pou Kombo||1867|6|protect|1860年代反法起义领袖。|Leader of an 1860s revolt against French rule.
+西瓦塔亲王|Si Votha|1841|1891|6|protect|诺罗敦之弟，长期领导反抗。|Norodom's half-brother and long-time rebel.
+尊纳僧王|Chuon Nath|1883|1969|0|protect|高棉语词典主编，国歌歌词作者。|Editor of the Khmer dictionary and writer of the national anthem.
+胡达僧王|Huot Tath|1891|1975|0|protect|高棉语研究与佛教改革者，1975年遇害。|Scholar and reforming monk, killed in 1975.
+卡佩莱斯|Suzanne Karpelès|1890|1968|9|protect|主持创办佛教研究院的法国学者。|French scholar who led the Buddhist Institute.
+克罗姆·诺伊|Krom Ngoy|1865|1936|3|protect|弹唱长琴吟诗的民间诗人。|A folk poet who sang verses to the chapei lute.
+赫姆乔|Hem Chieu|1898|1943|6|japan|反殖民僧人，死于昆仑岛监狱。|Anti-colonial monk who died in the Con Dao prison.
+林金|Rim Kin|1911|1959|3|japan|现代高棉小说先驱，著《索帕》。|A pioneer of the modern novel, author of Sophat.
+努哈|Nou Hach|1916|1975|3|japan|小说《凋谢的花》作者。|Author of The Faded Flower.
+万莫利万|Vann Molyvann|1926|2017|2|sangkum|“新高棉建筑”代表，设计独立纪念碑和国家体育场。|Leading architect of New Khmer style: the Independence Monument and National Stadium.
+辛·西萨穆|Sinn Sisamouth|1932|1976|4|sangkum|最受喜爱的男歌手，红色高棉时期遇难。|The most loved male singer, lost under the Khmer Rouge.
+罗丝·塞蕾索蒂亚|Ros Serey Sothea|1948|1977|4|sangkum|“金嗓子”女歌手，红色高棉时期遇难。|The golden-voiced singer, who died under the Khmer Rouge.
+潘龙|Pen Ran|1944|1979|4|sangkum|活泼风格的流行女歌手。|A lively pop singer of the 1960s.
+帕花黛薇公主|Norodom Buppha Devi|1943|2019|4|sangkum|王家芭蕾舞首席舞者，后任文化大臣。|Star of the royal ballet and later culture minister.
+贝尔纳-菲利普·格罗利埃|Bernard-Philippe Groslier|1926|1986|9|sangkum|研究吴哥水利城市的考古学家。|Archaeologist of Angkor's water city.
+胡荣|Hou Yuon|1930|1975|7|sangkum|左翼学者与议员，后被红色高棉处死。|Leftist scholar and MP, later killed by the Khmer Rouge.
+英萨利|Ieng Sary|1925|2013|7|dk|民主柬埔寨外长，受审期间去世。|DK foreign minister; died while on trial.
+宋成|Son Sen|1930|1997|7|dk|负责安全与军事，1997年被波尔布特下令杀害。|In charge of security; killed on Pol Pot's order in 1997.
+塔莫|Ta Mok|1924|2006|7|dk|西南大区军事首领，外号“屠夫”，未审即死。|Southwest Zone commander nicknamed the Butcher; died untried.
+杜赫（康克由）|Kaing Guek Eav (Duch)|1942|2020|7|dk|S-21监狱长，被判终身监禁。|Head of S-21, sentenced to life.
+万纳|Vann Nath|1946|2011|4|dk|S-21幸存画家，以画作作证。|A painter who survived S-21 and bore witness in his art.
+冲梅|Chum Mey|||6|dk|S-21幸存者，长期讲述经历。|S-21 survivor who has told his story for years.
+波孟|Bou Meng|1941|2026|6|dk|S-21幸存画家，2026年去世。|A painter who survived S-21; died in 2026.
+狄潘|Dith Pran|1942|2008|3|dk|记者，影片《杀戮之地》原型。|The journalist whose story became The Killing Fields.
+吴汉润|Haing S. Ngor|1940|1996|4|dk|医生与幸存者，凭《杀戮之地》获奥斯卡。|Doctor and survivor who won an Oscar for The Killing Fields.
+潘礼德|Rithy Panh|1964||4|prk|导演，以纪录片记录红色高棉记忆。|Film director of the memory of the Khmer Rouge years.
+马哈·哥沙南达|Maha Ghosananda|1929|2007|0|untac|发起“和平行走”的僧人。|The monk who led peace walks.
+德文|Tep Vong|1932|2024|0|prk|1979年后佛教重建时期的僧王。|Supreme patriarch in the rebuilding of Buddhism.
+尤昌|Youk Chhang|1961||1|hunsen|柬埔寨文献中心主任。|Director of the Documentation Center of Cambodia.
+阿基拉|Aki Ra|1970||6|hunsen|前童兵，自学排雷，办地雷博物馆。|A former child soldier who became a deminer and founded a landmine museum.
+洛昂·翁|Loung Ung|1970||3|hunsen|回忆录《他们先杀了我父亲》作者。|Author of First They Killed My Father.
+沙菲丽|Sophiline Cheam Shapiro|1967||4|hunsen|古典舞编导。|A classical dance choreographer.
+孔奈|Kong Nay|1944|2024|4|hunsen|盲人长琴弹唱大师。|Blind master of the chapei.
+甘莱|Kem Ley|1970|2016|7|hunsen|时事评论员，遇刺身亡。|Political analyst, assassinated.
+森兰西|Sam Rainsy|1949||7|hunsen|反对党领袖，长期流亡海外。|Opposition leader, long in exile.
+金速卡|Kem Sokha|1953||7|hunsen|原反对党党首，2023年判叛国罪，2026年部分特赦。|Former opposition head, convicted of treason in 2023 and partly pardoned in 2026.
+穆索华|Mu Sochua|1954||7|hunsen|反对派女政治家与妇女权益倡导者。|Opposition politician and advocate for women.
+宋西瓦梅|Sorn Seavmey|1995||8|hunsen|跆拳道选手，为柬埔寨赢得首枚亚运金牌。|Taekwondo fighter who won Cambodia's first Asian Games gold.
+因（文学家）|Oknha Suttantaprija Ind|1859|1924|3|protect|诗人与《伽提楼迦》道德故事集作者。|Poet and author of the Gatilok moral tales.

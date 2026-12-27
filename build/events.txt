@@ -1,0 +1,175 @@
+-9000||hoabin|3|LaangSpean|洞穴里的早期居民|Early cave dwellers|拉安斯边洞穴的地层显示，很早就有人在这里使用打制石器、猎取野兽。更深层的遗物年代更早，研究仍在进行。|Layers at Laang Spean show people using flaked stone tools and hunting here very early; deeper finds are older and still being studied.
+-1500||bronze|5|SamrongSen|稻作村落与贝丘|Rice villages and shell mounds|桑隆森等地的村落种稻、捕鱼，留下厚厚的贝壳堆积、磨光石斧和陶器。|Villages such as Samrong Sen grew rice and fished, leaving deep shell layers, polished axes and pottery.
+-400||iron|4|PhumSnay|铁器传入|Iron arrives|铁制工具和武器出现，开垦与战争的能力都提高了。|Iron tools and weapons appeared, changing farming and fighting.
+-100||iron|6|OcEo|印度方向的贸易渐盛|Trade with India grows|玛瑙珠、玻璃器等舶来品出现在墓葬里，中南半岛南部成为海上航线上的一站。|Carnelian and glass beads in graves show the south of the peninsula joining sea routes.
+50||funan|0|BaPhnom|扶南立国的传说|The founding legend of Funan|中国史书记载外来者混填娶女王柳叶；高棉传说则讲婆罗门与龙女成婚。两者可能反映同一类记忆。|Chinese records tell of Huntian marrying Queen Liuye; Khmer tales speak of a brahmin and a naga princess.
+225||funan|1||范师蔓扩张|Fan Shiman expands|范师蔓造大船渡海，征服周边十余国，扶南势力扩大。|Fan Shiman built large ships and subdued more than ten neighbouring states.
+243||funan|6||扶南向东吴进贡|Mission to Eastern Wu|范旃遣使向孙吴进贡乐人和方物。|Fan Zhan sent musicians and local goods to the Wu court.
+250||funan|6|OcEo|康泰、朱应出使扶南|Kang Tai and Zhu Ying visit|东吴使者到访扶南，他们的记述（原书已佚，片段传世）是了解扶南的重要资料。年份约在三世纪中叶。|Wu envoys visited; surviving fragments of their accounts are a key source on Funan. The date is mid-third century.
+357||funan|6||向东晋进贡驯象|Elephants for the Jin|竺旃檀遣使向东晋献驯象。|Zhu Zhantan sent tame elephants to the Eastern Jin.
+484||funan|6||僧人那伽仙使南齐|Nagasena's mission to Qi|扶南王派印度僧人那伽仙到建康上书，请求协助对付林邑。|The king sent the monk Nagasena to the Qi court, asking help against Linyi (Champa).
+503||funan|2||扶南僧人到梁朝译经|Funan monks translate in China|曼陀罗仙、僧伽婆罗等扶南僧人先后在建康翻译佛经，梁朝还设“扶南馆”。|Mandrasena and Sanghapala translated sutras at the Liang capital, which had a Funan hall for them.
+514||funan|0||留陁跋摩即位|Rudravarman takes the throne|阇耶跋摩去世后，庶子留陁跋摩杀嫡弟自立。|On Jayavarman's death his son Rudravarman killed the heir and took the throne.
+550||chenla|1||真腊崛起、扶南衰落|Chenla rises, Funan fades|拔婆跋摩兄弟向南扩张。扶南王廷南迁，最终并入真腊。|Bhavavarman and his kin pushed south; Funan's court withdrew and was absorbed.
+616||chenla|6|Sambor|真腊遣使隋朝|Mission to Sui China|《隋书》记大业十二年真腊遣使，并描写伊赏那城的宫廷和风俗。|The Book of Sui records a mission in 616 and describes the court at Ishanapura.
+628||chenla|3|Sambor|伊赏那城砖塔群|The temples of Ishanapura|伊赏那跋摩一世时期营建大批八角形砖塔，是吴哥以前建筑艺术的代表。|Octagonal brick towers built under Isanavarman I represent pre-Angkorian art at its best.
+681||chenla|0||阇耶跋摩一世去世|Death of Jayavarman I|他没有男性继承人，由阇耶提鞞女王掌权，王国逐渐松散。|With no son, Queen Jayadevi ruled and the kingdom loosened.
+706||split|0||水陆真腊分立|Land and Water Chenla|据《新唐书》，神龙年间以后真腊分为陆、水两部分。|The New Book of Tang records a split after the Shenlong years (705–707).
+753||split|6||陆真腊向唐朝遣使|Land Chenla and Tang|文单（陆真腊）王子率团到长安，还随唐军参加过对南诏的行动。|A Wendan prince led a mission to Chang'an and joined a Tang campaign against Nanzhao.
+774||split|1||沿海遭袭扰|Coastal raids|占婆碑铭记载来自南方海上的袭击者劫掠沿岸；高棉沿海也受影响。|Cham inscriptions record sea raiders from the south; Khmer coasts were hit too.
+802||found|0|Kulen|荔枝山仪式|The rite on Phnom Kulen|阇耶跋摩二世举行仪式，宣告脱离“阇婆”支配、成为转轮圣王。记载来自两百多年后的碑铭。|Jayavarman II held a rite declaring freedom from “Java” and universal kingship, known from an inscription two centuries later.
+879||found|2|Roluos|圣牛寺建成|Preah Ko dedicated|因陀罗跋摩一世建寺供奉祖先与湿婆。|Indravarman I dedicated a temple to his ancestors and Shiva.
+881||found|3|Roluos|巴孔寺与大水池|The Bakong and a great reservoir|第一座大型石砌寺庙山，配合大水池，成为后来吴哥王的样板。|The first great stone temple-mountain, with a huge reservoir, set the pattern for later kings.
+889||found|0|Angkor|定都耶输陀罗补罗|Yashodharapura founded|耶输跋摩一世以巴肯山为中心建新都，开凿东大水库。|Yasovarman I centred a new capital on Phnom Bakheng and dug the East Baray.
+928||kohker|0|KohKer|迁都贡开|The move to Koh Ker|阇耶跋摩四世在贡开统治，兴建大普兰金字塔。|Jayavarman IV ruled from Koh Ker and built the Prang pyramid.
+944||angkor2|0|Angkor|还都吴哥|Return to Angkor|罗贞陀罗跋摩二世即位后把都城迁回吴哥。|Rajendravarman II brought the capital back.
+946||angkor2|1|Vijaya|远征占婆|Expedition to Champa|高棉军队攻入占婆，掠走神像。|A Khmer army raided Champa and carried off a statue.
+953||angkor2|2|Angkor|东梅奔寺建成|East Mebon consecrated|建在东大水库中央人工岛上，纪念国王的父母。|Built on an island in the East Baray for the king's parents.
+961||angkor2|2|Angkor|比粒寺建成|Pre Rup consecrated|砖与红土的寺庙山。|A temple-mountain of brick and laterite.
+967||angkor2|3|BanteaySrei|女王宫落成|Banteay Srei consecrated|由王师耶若婆罗诃兄弟营建，以精细浮雕著称。|Built by the royal teacher Yajnavaraha and his brother, famed for delicate carving.
+1010||surya1|0|Angkor|苏利耶跋摩一世控制吴哥|Suryavarman I wins Angkor|长年内战结束。约1011年，大批官员宣誓效忠，誓词刻在王宫门柱上。|Years of war ended; around 1011 officials swore an oath carved on the palace gateway.
+1025||surya1|5||势力进入湄南河流域|Into the Chao Phraya basin|罗斛（华富里）一带受吴哥控制，商路西通孟族地区。|Lopburi came under Angkor, opening routes to the Mon lands.
+1038||surya1|2|PreahVihear|扩建柏威夏寺|Preah Vihear enlarged|扁担山脉崖顶的湿婆寺庙在多位国王手中扩建，苏利耶跋摩时期尤盛。|The cliff-top Shiva temple in the Dangrek range was enlarged, notably under Suryavarman I.
+1060||surya1|4|Angkor|西大水库与巴方寺|West Baray and Baphuon|西大水库长约八公里，至今仍蓄水。巴方寺是当时最高大的寺庙山之一。|The West Baray, about 8 km long, still holds water; the Baphuon was among the tallest temples.
+1107||surya2|0||摩醯陀罗补罗王系确立|The Mahidharapura line|来自扁担山以北的家族掌握王位。|A family from north of the Dangrek held the throne.
+1116||surya2|6||遣使宋朝|Mission to Song China|政和六年真腊使团到达汴京，1120年再次遣使。|A mission reached Kaifeng in 1116, with another in 1120.
+1128||surya2|1||对大越用兵|War with Dai Viet|苏利耶跋摩二世联合占婆进攻大越，多次无功而返。|Suryavarman II attacked Dai Viet with Cham help, several times without success.
+1145||surya2|1|Vijaya|攻占占婆毗阇耶|Vijaya taken|高棉军一度占领占婆都城，1149年被赶出。|Khmer forces held the Cham capital until driven out in 1149.
+1150||surya2|2|Angkor|吴哥窟基本建成|Angkor Wat largely complete|环壕、回廊和五塔构成毗湿奴神山，回廊浮雕长达数百米。后来长期作为佛寺使用。年份为约数。|Moat, galleries and five towers form Vishnu's mountain, with hundreds of metres of relief; later long used as a Buddhist temple. Date approximate.
+1177||cham|1|Angkor|占婆洗劫吴哥|The Cham sack of Angkor|占婆军队沿湄公河与洞里萨湖进攻，国王被杀。|A Cham fleet came up the Mekong and Tonle Sap; the king was killed.
+1181||j7|0|Angkor|阇耶跋摩七世加冕|Coronation of Jayavarman VII|击退占婆人后正式即位。|He was crowned after driving out the Chams.
+1186||j7|2|Angkor|塔布茏寺供奉母亲|Ta Prohm dedicated|碑铭列出寺院的庞大僧众与供给村庄。|Its inscription lists a great community and many supplying villages.
+1191||j7|2|Angkor|圣剑寺供奉父亲|Preah Khan dedicated|既是寺院也是学术中心。|A monastery and centre of learning for the king's father.
+1191||j7|4||一百零二所医院|The 102 hospitals|碑铭记载全国设医院，配医师、药材和供应村。|Inscriptions describe hospitals with doctors, medicines and supporting villages.
+1190|1203|j7|1|Vijaya|征服占婆|Champa conquered|经数次战争，占婆在约二十年间受吴哥控制。|After several wars Champa was held for about two decades.
+1200||j7|3|Angkor|吴哥通王城与巴戎寺|Angkor Thom and the Bayon|九平方公里的王城，中央巴戎寺塔上刻着巨大的微笑面孔。年份为约数。|A walled city of 9 sq km; the Bayon's towers carry great smiling faces. Date approximate.
+1203||j7|3|BanteayChhmar|班迭奇玛寺|Banteay Chhmar|西北边地的大寺，以千手观音浮雕闻名。|A great northwestern temple known for many-armed Avalokiteshvara reliefs.
+1243||lateang|2|Angkor|湿婆信仰回潮|A Shaivite reaction|阇耶跋摩八世时期许多佛像被毁或改刻。|Under Jayavarman VIII many Buddha images were defaced or recut.
+1283||lateang|1||应对元朝压力|Under Yuan pressure|元军攻占婆时曾有使者被高棉扣押，吴哥随后向元朝进贡以避免战争。|Envoys were seized while the Yuan attacked Champa; Angkor later sent tribute to avoid war.
+1296|1297|lateang|6|Angkor|周达观访问吴哥|Zhou Daguan at Angkor|他在当地约一年，回国后写《真腊风土记》，记录王宫、服饰、市场、宗教和日常生活，是极珍贵的史料。|He stayed nearly a year and wrote A Record of Cambodia on the court, dress, markets, faiths and daily life.
+1309||lateang|2||最早的巴利文碑铭之一|An early Pali inscription|记载国王支持上座部佛寺，反映信仰转向。|Records royal support for a Theravada monastery, showing the change of faith.
+1327||lateang|3|Angkor|最后的梵文碑铭时代|The last Sanskrit inscriptions|此后梵文碑铭基本停止，历史资料一下子变少。|Sanskrit inscriptions stop around now and sources grow thin.
+1352||lateang|1|Ayutthaya|与阿瑜陀耶的战争|War with Ayutthaya|1350年建立的阿瑜陀耶多次进攻吴哥。早期战事的年份与经过，各家编年史不一。|The new Siamese kingdom attacked Angkor repeatedly; chronicles differ on dates.
+1371||lateang|6||向明朝遣使|Missions to the Ming|《明史》记洪武年间真腊多次朝贡。|The Ming History records repeated missions.
+1431||chaktomuk|0|PhnomPenh|王廷离开吴哥|The court leaves Angkor|传统说法认为1431年暹罗攻破吴哥后迁都。现代研究认为迁移是渐进的，也与气候、水利和贸易变化有关。|Tradition says the court moved after a Siamese attack in 1431; research sees a gradual shift also driven by climate, waterworks and trade.
+1434||chaktomuk|0|PhnomPenh|定都金边|Capital at Phnom Penh|编年史称蓬黑阿·亚特在四臂湾建都。塔山寺与奔夫人传说也与这座城市相连。|Chronicles say Ponhea Yat built his capital at Chaktomuk, a city tied to the legend of Lady Penh and Wat Phnom.
+1512||chaktomuk|0||干篡位|Kan seizes the throne|内战持续十多年。|Civil war followed for more than a decade.
+1511||chaktomuk|6||葡萄牙人首次接触|First Portuguese contact|葡萄牙使者到访，欧洲文献开始记载柬埔寨。|A Portuguese envoy arrived and Europeans began writing about Cambodia.
+1529||longvek|0|Longvek|定都洛韦|Longvek becomes capital|安赞一世平定内乱后营建洛韦。年份各说不一。|Ang Chan I built Longvek after restoring order; dates vary.
+1550||longvek|3|Angkor|国王重修吴哥窟|A king returns to Angkor|十六世纪中叶王室重新关注吴哥，补刻吴哥窟未完成的浮雕。|In the mid-16th century kings returned to Angkor and finished some of the Angkor Wat reliefs.
+1555||longvek|2|Longvek|葡萄牙传教士到来|A Dominican missionary|修士加斯帕·达·克鲁斯来传教，记下当地情况，收效甚微。|Gaspar da Cruz came, described the country and made few converts.
+1570||longvek|1|Ayutthaya|反攻暹罗|Raids on Siam|趁缅甸重创阿瑜陀耶，高棉多次西进。|With Ayutthaya weakened by Burma, Khmer armies struck westward.
+1594||longvek|1|Longvek|洛韦陷落|The fall of Longvek|暹罗军队攻破洛韦，掠走人口和典籍。“圣牛圣宝”传说即与此事相关。|A Siamese army took Longvek and carried off people and books; the Preah Ko Preah Keo legend recalls it.
+1596||udong|1|SreiSanthor|西班牙与葡萄牙冒险者插手|Iberian adventurers|布拉斯·鲁伊斯等人卷入王位之争，1599年在冲突中被杀。|Blas Ruiz and others meddled in the succession and were killed in 1599.
+1618||udong|0|Oudong|定都乌栋|Oudong becomes capital|吉·哲塔二世即位，停止向阿瑜陀耶进贡。|Chey Chettha II took the throne and stopped tribute to Ayutthaya.
+1620||udong|6|Hue|与越南阮主联姻|A Vietnamese marriage|国王娶阮主之女，越南移民与势力随之进入南方。|The king married a Nguyen princess, and Vietnamese settlers and influence followed.
+1623||udong|5|PreyNokor|普利安哥设关|Customs posts at Prey Nokor|高棉准许阮主在今西贡一带设税关，后来成为越南控制三角洲的起点。|The king allowed Vietnamese customs posts at today's Ho Chi Minh City, a first step in losing the delta.
+1643||udong|1|PhnomPenh|与荷兰东印度公司冲突|Clash with the Dutch|荷兰商馆人员被杀，次年高棉水军击退荷兰船队。|Dutch staff were killed and the next year a Dutch fleet was beaten back.
+1658||udong|1||阮主首次军事干预|First Vietnamese intervention|应叛乱王子请求出兵，俘走国王。|Called in by rebel princes, a Vietnamese army captured the king.
+1698||udong|0|PreyNokor|阮主设嘉定府|Vietnam administers Saigon|越南在三角洲东部正式设官治理。|Vietnam set up formal administration in the eastern delta.
+1757||udong|0||三角洲最后部分割让|The last delta lands ceded|为换取支持，王室把湄公河三角洲剩余地区让给阮主。这段历史至今仍影响两国关系和“下高棉”人的处境。|In return for backing, the last delta districts passed to the Nguyen; it still colours relations and the lives of the Khmer Krom.
+1772||udong|1|PhnomPenh|郑信军队攻入|Taksin's invasion|暹罗吞武里王朝军队焚毁金边一带。|Siam's Thonburi army burned the Phnom Penh area.
+1794||vietsiam|0|Oudong|安恩回国复位|Ang Eng returns|在曼谷受扶持回国；马德望、暹粒一带改由暹罗直接管辖。|He returned from Bangkok; Battambang and Siem Reap passed under direct Siamese rule.
+1813||vietsiam|0|PhnomPenh|越南军队进驻金边|Vietnam's garrison|安赞二世依靠越南回到王位，越南在金边驻军设官。|Ang Chan II was restored by Vietnam, which garrisoned Phnom Penh.
+1835||vietsiam|0||设“镇西城”|Tran Tay province|越南扶立梅女王，推行越式官制、服饰和行政区划。|Vietnam set up Queen Ang Mey and imposed its offices, dress and provinces.
+1840||vietsiam|1||大起义|The great revolt|反抗越南统治的起义遍及全国，暹罗出兵支持安东。|A countrywide rising against Vietnamese rule; Siam backed Ang Duong.
+1848||angduong|0|Oudong|安东加冕|Ang Duong crowned|暹越议和后双方都承认他为王。|After terms between Siam and Vietnam both recognised him.
+1853||angduong|6|Kampot|尝试联络法国|Reaching out to France|安东经新加坡渠道向拿破仑三世表达善意；1856年法国使节蒙蒂尼来访未能签约。|He sent overtures to Napoleon III; the 1856 Montigny mission did not produce a treaty.
+1860||angduong|3|Angkor|亨利·穆奥游记让吴哥闻名欧洲|Mouhot makes Angkor famous|法国博物学家穆奥到访吴哥，身后出版的游记引起轰动。吴哥从未被当地人遗忘。|The naturalist Mouhot's posthumous travels caused a stir in Europe; locals had never forgotten Angkor.
+1863||protect|0|Oudong|法柬保护条约|The protectorate treaty|8月11日诺罗敦与法国签约，接受保护。|On 11 August Norodom signed the treaty of protection.
+1866||protect|0|PhnomPenh|迁都金边|Capital to Phnom Penh|王宫迁到金边。|The royal palace moved to Phnom Penh.
+1867||protect|6|Bangkok|法暹条约|Franco-Siamese treaty|暹罗承认法国对柬埔寨的保护，法国承认暹罗保有马德望和暹粒。|Siam recognised the protectorate; France accepted Siam's hold on Battambang and Siem Reap.
+1884||protect|0|PhnomPenh|强加1884年专约|The 1884 convention|法国总督带兵入宫迫使国王签字，行政实权落入法国驻扎官手中，并废除奴役制度。|The French governor forced the king to sign; French residents took real power and bondage was to end.
+1885|1887|protect|1||全国反抗|The great rising|西瓦塔等领导起义，法国被迫放缓改革。|Led by Si Votha and others, it forced France to slow its reforms.
+1887||protect|0||并入法属印度支那|Part of French Indochina|与越南各部（后来还有老挝）组成联邦。|Joined with Vietnam's parts, later Laos, in one union.
+1907||protect|6|Battambang|西北三省归还|The north-west returns|法暹条约使马德望、暹粒、诗梳风回到柬埔寨。|A treaty returned Battambang, Siem Reap and Sisophon.
+1908||protect|3|Angkor|吴哥保护机构成立|Angkor Conservation|法国远东学院开始系统清理、修复吴哥。|The French School of the Far East began systematic care of Angkor.
+1916||protect|1||1916年请愿运动|The 1916 Affair|数万农民进金边抗议重税和劳役。|Tens of thousands of peasants marched to Phnom Penh against taxes and forced labour.
+1925||protect|1||驻扎官巴德兹被杀|The Bardez killing|村民因催税打死法国官员，反映农村积怨。|Villagers killed a French tax-collecting resident, showing rural anger.
+1930||protect|3|PhnomPenh|佛教研究院成立|The Buddhist Institute|推动高棉文佛典、语言和民俗研究，培养了一批知识分子。|It fostered Khmer scriptures, language and folklore and nurtured intellectuals.
+1936||protect|3|PhnomPenh|首份高棉文报纸《吴哥》|Nagaravatta|山玉成等参与的报纸宣传民族意识。|The newspaper of Son Ngoc Thanh's circle spread national feeling.
+1938||protect|3|PhnomPenh|高棉语词典出版|The Khmer dictionary|僧王尊纳主持的词典陆续出版，影响现代高棉文。|Chuon Nath's dictionary began to appear and shaped modern written Khmer.
+1941||japan|0|PhnomPenh|西哈努克即位|Sihanouk crowned|法国选中18岁的西哈努克。|France chose the 18-year-old.
+1941||japan|1|Battambang|西北部划给泰国|Land ceded to Thailand|法泰战争后在日本调停下签《东京条约》，马德望和暹粒大部划给泰国。|After the Franco-Thai war, a Japanese-brokered treaty gave Thailand much of the north-west.
+1942||japan|1|PhnomPenh|伞的示威|The Umbrella Revolt|僧人赫姆乔被捕引发示威，遭镇压。|The arrest of the monk Hem Chieu led to a march that was crushed.
+1945||japan|0|PhnomPenh|宣布独立|Independence declared|3月日本推翻法国政权后国王宣布独立；10月法国重返。|After Japan removed the French in March the king declared independence; France returned in October.
+1946||japan|6|Battambang|收回西北各省|The provinces return again|泰国交还1941年所得土地。|Thailand handed back the land taken in 1941.
+1947||japan|0|PhnomPenh|第一部宪法|The first constitution|确立君主立宪和议会，民主党占优势。|A constitutional monarchy with an assembly led by the Democrats.
+1949||japan|6||法柬条约|The 1949 treaty|有限独立，军事、财政等仍受法国控制。|Limited independence; France kept control of key matters.
+1951||japan|0||高棉人民革命党成立|Khmer People's Revolutionary Party|从印度支那共产党分出，是日后人民党与红色高棉共同的源头之一。|Split from the Indochinese Communist Party, a root of both today's CPP and the Khmer Rouge.
+1953||japan|0|PhnomPenh|独立日|Independence|11月9日法军向国王移交指挥权。|On 9 November command passed to the king.
+1954||sangkum|6||日内瓦会议|The Geneva Conference|确认柬埔寨独立与领土完整，越盟部队撤出。|Confirmed independence and the withdrawal of Viet Minh forces.
+1955||sangkum|0|PhnomPenh|让位从政|Abdication for politics|西哈努克让位，组建人民社会同盟，9月选举囊括全部议席。|Sihanouk abdicated, founded the Sangkum and won every seat in September.
+1958||sangkum|6||与中国建交|Relations with China|7月19日与中华人民共和国建立外交关系。|Diplomatic ties with the People's Republic of China from 19 July.
+1959||sangkum|0|SiemReap|政变与炸弹阴谋|Plots against the king|达春事件与王宫包裹炸弹，加深对西方和邻国的不信任。|The Dap Chhuon plot and a parcel bomb deepened distrust of the West and neighbours.
+1962||sangkum|6|PreahVihear|国际法院判柏威夏寺归柬|Preah Vihear ruling|6月15日国际法院裁定寺庙位于柬埔寨主权之下。|On 15 June the International Court of Justice ruled the temple is under Cambodian sovereignty.
+1963||sangkum|0||红色高棉领导人转入丛林|Leaders go underground|沙洛特绍（波尔布特）成为党的书记后离开金边。|Saloth Sar (Pol Pot), now party secretary, left the capital.
+1965||sangkum|6||与美国断交|Break with the United States|越战扩大，边境屡遭波及。|As the Vietnam War spread across the border.
+1967||sangkum|1|Samlaut|桑洛农民起义|The Samlaut rising|征粮政策引发起义，遭严厉镇压，左翼转向武装斗争。|A revolt over rice levies was harshly crushed and the left took up arms.
+1969||sangkum|1||美军秘密轰炸开始|The secret bombing begins|3月起美国B-52轰炸柬埔寨东部的越南据点，此后持续到1973年，平民伤亡巨大，具体数字有争议。|From March US B-52s bombed Vietnamese bases in the east; bombing ran to 1973 with heavy civilian loss, the numbers disputed.
+1970||republic|0|PhnomPenh|废黜西哈努克|The coup of March 1970|3月18日国会投票罢免西哈努克，朗诺政府掌权。|On 18 March the assembly removed Sihanouk and Lon Nol's government took over.
+1970||republic|1||战火全面蔓延|War spreads|4月起美军与南越军进入东部；越军和红色高棉控制大片乡村。反越暴力造成许多越南裔平民遇害。|US and South Vietnamese forces entered the east; Vietnamese and Khmer Rouge took much countryside. Many Vietnamese civilians were killed in violence.
+1970||republic|0|PhnomPenh|成立高棉共和国|The Republic proclaimed|10月9日宣布废除王制。|The monarchy was abolished on 9 October.
+1973||republic|1||美军停止轰炸|Bombing halts|8月15日美国国会要求停止轰炸。|US bombing ended on 15 August under an order from Congress.
+1975||republic|1|PhnomPenh|金边陷落|Phnom Penh falls|4月17日红色高棉进城，随即下令全城居民撤离。|The Khmer Rouge entered on 17 April and at once emptied the city.
+1975||dk|0|TuolSleng|S-21监狱|S-21 prison|前中学改成审讯监狱，约一万四千至两万人被关押，绝大多数被处决。受害者常被押到琼邑杀害。|A school became an interrogation centre; some 14,000 to 20,000 were held and nearly all killed, many at Choeung Ek.
+1976||dk|0|PhnomPenh|民主柬埔寨成立|Democratic Kampuchea|1月颁布宪法，4月波尔布特任总理。|A constitution in January and Pol Pot as premier in April.
+1976||dk|5||“四年计划”|The Four-Year Plan|要求稻米产量大幅增加，劳动强度极高，口粮极少，引发大规模饥荒。|Impossible rice targets, crushing labour and tiny rations brought famine.
+1977||dk|1||对越边境进攻|Attacks into Vietnam|红色高棉多次越境屠杀平民，1978年4月巴祝惨案最为惨烈。党内清洗同时扩大。|Cross-border massacres, worst at Ba Chuc in April 1978, as purges inside the party widened.
+1978||dk|1|Kratie|东部大清洗|The Eastern Zone purge|中央对东部大区展开清洗，大量干部和民众被杀或强迫迁移。|The centre purged the east, killing and deporting great numbers.
+1979||prk|1|PhnomPenh|越军攻占金边|Vietnam takes Phnom Penh|1月7日红色高棉政权倒台。|On 7 January the Khmer Rouge regime fell.
+1979||prk|5||饥荒与难民潮|Famine and flight|战乱中粮食断绝，数十万人涌向泰国边境，国际救援展开。|Hunger drove hundreds of thousands to the Thai border and an international relief effort followed.
+1979||prk|0|PhnomPenh|缺席审判波尔布特与英萨利|The 1979 trial in absentia|8月人民革命法庭判两人死刑。程序受到质疑，但保存了大量证词。|A people's tribunal sentenced both to death in August; its process was criticised but it kept much testimony.
+1982||prk|6||抵抗力量联合政府|The coalition government|西哈努克、宋双和红色高棉三方组成联合政府，在联合国保有席位。|Sihanouk, Son Sann and the Khmer Rouge formed a coalition holding the UN seat.
+1984||prk|1||“K5”边境工程|The K5 barrier|大批平民被征去泰柬边境清林布雷，许多人死于疟疾和地雷。|Many civilians were drafted to build a mined barrier; many died of malaria and mines.
+1985||prk|0|PhnomPenh|洪森任总理|Hun Sen becomes premier|1984年末起任总理。|Premier from the turn of 1984–85.
+1989||soc|1||越南撤军|Vietnam withdraws|9月宣布撤出最后部队。|The last troops left in September.
+1989||soc|2||佛教地位恢复|Buddhism restored|国名改为柬埔寨国，佛教重新成为国教。|The state was renamed and Buddhism restored as state religion.
+1991||untac|6||巴黎和平协定|The Paris Peace Accords|10月23日签署，联合国过渡机构接管重要部门。|Signed on 23 October, giving the UN a large role.
+1992||untac|0|PhnomPenh|UNTAC进驻|UNTAC arrives|约两万军警和文职人员，协助难民返乡和扫雷。|About 20,000 soldiers, police and civilians helped refugees home and cleared mines.
+1992||untac|3|Angkor|吴哥列入世界遗产|Angkor becomes World Heritage|同时列入濒危名录（2004年移出）。|Also listed as in danger until 2004.
+1993||untac|0|PhnomPenh|联合国监督大选|The 1993 election|5月23至28日投票。|Held from 23 to 28 May.
+1993||dual|0|PhnomPenh|王国复辟|The monarchy restored|9月24日颁布宪法，西哈努克复位。|The constitution of 24 September restored the throne.
+1997||dual|1|PhnomPenh|集会遭手榴弹袭击|The 1997 grenade attack|3月30日反对派集会遇袭，至少十余人死亡，案件至今未破。|On 30 March an opposition rally was bombed, killing at least a dozen; no one has been convicted.
+1997||dual|1|PhnomPenh|7月武力冲突|The July 1997 fighting|人民党与奉辛比克党军队交战，拉那烈出走。一些人称之为政变，政府称是平定非法行动。|CPP and FUNCINPEC forces fought and Ranariddh fled; some call it a coup, the government calls it restoring order.
+1998||hunsen|1|AnlongVeng|红色高棉终结|The end of the Khmer Rouge|4月波尔布特死亡，年底残余领导人投降。|Pol Pot died in April and the last leaders surrendered by December.
+1999||hunsen|6||加入东盟|Joining ASEAN|4月30日成为第十个成员国。|The tenth member from 30 April.
+2003||hunsen|6|PhnomPenh|反泰骚乱|The anti-Thai riots|因传言泰国女演员称吴哥窟属泰国，泰国使馆和企业遭焚。|A rumour about a Thai actress and Angkor Wat led to the burning of the Thai embassy and businesses.
+2003||hunsen|0|PhnomPenh|同意设立特别法庭|A tribunal agreed|柬埔寨政府与联合国签署协议，审判红色高棉主要责任人。|The government and the UN agreed to try senior Khmer Rouge leaders.
+2004||hunsen|5||加入世贸组织|WTO membership|10月13日正式加入。|A member from 13 October.
+2004||hunsen|0|PhnomPenh|西哈莫尼即位|Sihamoni becomes king|西哈努克退位，王位委员会推举西哈莫尼。|Sihanouk abdicated and the Throne Council chose Sihamoni.
+2005||hunsen|5|Sihanoukville|近海油气与经济起飞|Boom years|制衣出口、旅游和建筑带动经济高速增长。|Garment exports, tourism and building drove rapid growth.
+2008||hunsen|1|PreahVihear|柏威夏寺申遗与对峙|Preah Vihear standoff|寺庙列入世界遗产后，泰柬军队在周边对峙，2011年发生炮战。|After the temple's UNESCO listing, troops faced off and shelled each other in 2011.
+2010||hunsen|3|PhnomPenh|钻石岛踩踏事件|The Koh Pich stampede|送水节最后一夜桥上踩踏，三百多人死亡。|More than 300 died on a bridge on the last night of the Water Festival.
+2010||hunsen|0|PhnomPenh|杜赫案判决|The Duch verdict|特别法庭首个判决，2012年上诉改判终身监禁。|The tribunal's first verdict; raised to life on appeal in 2012.
+2012||hunsen|6|PhnomPenh|东盟主席国与南海分歧|ASEAN chair|外长会议因南海问题首次未能发表联合公报。|Foreign ministers failed to agree a communiqué over the South China Sea.
+2013||hunsen|0|PhnomPenh|选举争议与大示威|The disputed 2013 election|反对党救国党议席大增并质疑结果，街头抗议持续数月。|The opposition gained strongly, disputed the result and protested for months.
+2013||hunsen|6|PreahVihear|国际法院解释判决|The 2013 ICJ interpretation|11月11日裁定寺庙所在山岬整体属柬埔寨。|On 11 November the court held the whole promontory is Cambodian.
+2014||hunsen|5|PhnomPenh|制衣工人罢工遭镇压|Garment strike crushed|1月军警开枪，数人死亡。|Security forces opened fire in January, killing several.
+2016||hunsen|0|PhnomPenh|评论员甘莱遇害|The killing of Kem Ley|7月在金边被枪杀，大批民众送葬。|The analyst was shot dead in July and huge crowds followed his funeral.
+2017||hunsen|0|PhnomPenh|救国党被解散|The CNRP dissolved|党首金速卡9月被捕，11月最高法院解散该党。|Kem Sokha was arrested in September and the Supreme Court dissolved the party in November.
+2017||hunsen|3|Sambor|三波坡雷古列入世界遗产|Sambor Prei Kuk inscribed|吴哥以前都城获得国际承认。|The pre-Angkor capital gained world status.
+2018||hunsen|0|PhnomPenh|人民党囊括全部议席|The CPP takes every seat|7月选举中主要反对党缺席。|With no main opposition in the July election.
+2018||hunsen|0|PhnomPenh|种族灭绝罪判决|Genocide verdicts|11月16日法庭认定农谢、乔森潘对占族和越南族犯下种族灭绝等罪（乔森潘仅针对越南族）。|On 16 November the court convicted Nuon Chea of genocide against Cham and Vietnamese, and Khieu Samphan against Vietnamese.
+2020||hunsen|5||欧盟部分取消贸易优惠|EU trade preferences cut|因人权状况，部分产品失去免税待遇。|Some goods lost duty-free access over rights concerns.
+2022||hunsen|6|Ream|云壤海军基地扩建|Work at Ream naval base|中国援建工程动工，美国等表达关切，柬方称不会让外国独占使用。|Chinese-funded work began; the US and others raised concerns, and Cambodia said no foreign power would have exclusive use.
+2022||hunsen|0|PhnomPenh|特别法庭终审|The tribunal's last ruling|9月维持乔森潘原判。法庭十余年共定罪三人。|In September Khieu Samphan's appeal was rejected; the court convicted three people in all.
+2023||hunsen|3|KohKer|贡开列入世界遗产|Koh Ker inscribed|9月通过。|Approved in September.
+2023||manet|0|PhnomPenh|洪玛奈出任首相|Hun Manet becomes PM|7月大选后，8月22日新政府就职。|Sworn in on 22 August after the July election.
+2024||manet|0|PhnomPenh|洪森任参议院主席|Hun Sen heads the Senate|4月就任。|Took the post in April.
+2024||manet|5|Kampot|德崇扶南运河开工|Funan Techo canal launched|8月5日举行开工仪式，计划连接湄公河与海岸，减少对越南航道的依赖；工程进度与融资受关注。|Launched on 5 August to link the Mekong to the coast and cut reliance on Vietnamese waterways; progress and financing are watched.
+2025||manet|6|Ream|云壤基地启用|Ream base reopened|4月扩建后的基地启用。|The upgraded base was inaugurated in April.
+2025||manet|3|TuolSleng|纪念地列入世界遗产|Memorial sites inscribed|7月11日吐斯廉、琼邑和M-13监狱旧址列入世界遗产。|On 11 July Tuol Sleng, Choeung Ek and the M-13 prison site were listed.
+2025||manet|1|PreahVihear|泰柬边境武装冲突|Border war with Thailand|7月24日交火，28日在马来西亚斡旋下停火。双方指责对方先开火。|Fighting broke out on 24 July and a ceasefire brokered in Malaysia followed on 28 July; each side blames the other.
+2025||manet|5|PhnomPenh|德崇国际机场启用|Techo International Airport|9月9日通航，10月20日正式启用。|Flights from 9 September, formal opening 20 October.
+2025||manet|6||吉隆坡联合宣言|The Kuala Lumpur declaration|10月26日两国总理在东盟峰会签署停火安排；11月因地雷事件被泰方暂停。|Signed on 26 October at the ASEAN summit; Thailand suspended it in November after a mine blast.
+2025||manet|1|Pailin|冲突再起与再次停火|Fighting resumes, then stops|12月边境再度交战，大量平民流离失所，12月27日签署停火。|Heavy fighting returned in December, displacing many people, until a ceasefire on 27 December.
+2025||manet|0|PhnomPenh|美国起诉太子集团陈志|Chen Zhi indicted|10月美国起诉并制裁，指其经营强迫劳动的网诈园区。|In October the US charged and sanctioned him over forced-labour scam compounds.
+2026||manet|0|PhnomPenh|陈志被遣送中国|Chen Zhi sent to China|1月在柬被捕并送往中国受审。|Arrested in Cambodia in January and sent to China.
+2026||manet|0|PhnomPenh|反网络诈骗法|The anti-scam law|4月国会通过，最高可判终身监禁。政府称前九个月拘留近三万人、捣毁七百多处窝点。|Passed in April with up to life terms; the government reports nearly 30,000 detentions and over 700 sites shut in nine months.
+2026||manet|0|PhnomPenh|国王赴北京治疗|The king's treatment|4月宫方公布国王患前列腺癌，7月回国；期间洪森代行国家元首职务。|The palace announced prostate cancer in April; he returned in July, with Hun Sen acting as head of state.
+2026||manet|0|PhnomPenh|金速卡获部分特赦|Kem Sokha pardoned in part|5月获释免刑，但政治权利仍受限制。|Freed from his sentence in May, though his political rights stay restricted.
+2026||manet|6||泰国废止2001年海上备忘录|Thailand drops the 2001 MOU|5月泰方废止后，柬埔寨依《联合国海洋法公约》启动强制调解。|After Thailand revoked it in May, Cambodia began compulsory conciliation under the law of the sea convention.
+2026||manet|1|PhnomPenh|义务兵役法修订|Conscription made compulsory|男性18至25岁须服役两年。|Men aged 18 to 25 must serve two years.
+2026||manet|6|PhnomPenh|法语国家组织峰会|The Francophonie Summit|11月15日起在金边举行，柬埔寨首次主办。|Held in Phnom Penh from 15 November, a first for Cambodia.
+2026||manet|3|PhnomPenh|高棉传统婚礼列入非遗|Khmer weddings listed by UNESCO|12月列入人类非物质文化遗产代表作名录。|Added to UNESCO's intangible heritage list in December.

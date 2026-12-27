@@ -1,0 +1,33 @@
+俄厄|Oc Eo|越南安江省俄厄遗址|Oc Eo site, An Giang, Vietnam|105.15|10.25|iron,funan|扶南的港口城市，有运河网和丰富的舶来品。|Funan's port city, with canals and imported goods.
+特牧城|Vyadhapura|波萝勉省巴普农一带（推定）|Around Ba Phnom, Prey Veng (probable)|105.40|11.25|funan|扶南都城，名字意为“猎人之城”。位置仍有争议。|Funan's capital, the city of hunters; its site is debated.
+吴哥波雷|Angkor Borei|茶胶省吴哥波雷|Angkor Borei, Takeo|104.97|10.99|funan,chenla|扶南重要城址，出土很早的高棉文碑铭。|A major Funan town with a very early dated Khmer inscription.
+拔婆补罗|Bhavapura|磅同一带（推定）|Around Kampong Thom (probable)|104.95|12.70|chenla|拔婆跋摩的王都。|The city of Bhavavarman.
+伊赏那城|Ishanapura|磅同省三波坡雷古|Sambor Prei Kuk, Kampong Thom|105.04|12.87|chenla|真腊都城，今为世界遗产。|Chenla's capital, now World Heritage.
+商菩补罗|Shambhupura|桔井省桑博|Sambor, Kratie|105.96|12.77|chenla,split|水陆真腊时期的重要中心。|A key centre of the Chenla split.
+瓦普寺（婆陀利首罗）|Bhadreshvara (Wat Phu)|老挝占巴塞|Champasak, Laos|105.82|14.85|chenla,split,surya1|高棉王室早期圣山寺庙。|An early royal mountain shrine of the Khmer.
+摩醯因陀罗山|Mahendraparvata|暹粒省荔枝山|Phnom Kulen, Siem Reap|104.11|13.57|found|802年仪式地点。|Site of the rite of 802.
+诃里诃罗洛耶|Hariharalaya|暹粒省罗洛士|Roluos, Siem Reap|103.98|13.33|found|吴哥迁都前的王城。|The capital before Angkor.
+耶输陀罗补罗|Yashodharapura|暹粒省吴哥遗址|Angkor, Siem Reap|103.87|13.41|found,angkor2,surya1,surya2,j7,lateang|吴哥王朝数百年的都城。|The Angkorian capital for centuries.
+乔克加尔吉亚|Chok Gargyar|柏威夏省贡开|Koh Ker, Preah Vihear|104.54|13.78|kohker|阇耶跋摩四世的都城。|The capital of Jayavarman IV.
+希卡列首罗|Shikhareshvara|柏威夏寺|Preah Vihear temple|104.68|14.39|surya1,surya2|崖顶湿婆寺。主权归柬埔寨，周边地段仍是泰柬争端的一部分。|A cliff-top Shiva shrine under Cambodian sovereignty; nearby land remains part of the dispute with Thailand.
+毗摩耶补罗|Vimayapura|泰国呵叻府披迈|Phimai, Thailand|102.49|15.22|surya1,surya2,j7|高棉在呵叻高原的重镇，有王道与吴哥相连。|A Khmer city on the Khorat plateau, linked to Angkor by royal road.
+罗斛|Lavapura (Lavo)|泰国华富里|Lopburi, Thailand|100.62|14.80|surya1,surya2,j7|吴哥在湄南河流域的据点。|Angkor's foothold in the Chao Phraya basin.
+毗阇耶|Vijaya|越南平定省阇槃城遗址|Do Ban, Binh Dinh, Vietnam|109.05|13.90|surya2,j7,cham|占婆都城，与高棉多次交战。|A Cham capital often at war with the Khmer.
+吴哥通|Angkor Thom (Mahanagara)|吴哥通王城遗址|Angkor Thom|103.86|13.44|j7,lateang|阇耶跋摩七世的方形王城。|Jayavarman VII's walled city.
+四臂湾|Chaktomuk|金边|Phnom Penh|104.93|11.57|chaktomuk,protect,japan,sangkum,manet|三河四支交汇处。|Where the rivers meet in four arms.
+斯雷桑托|Srei Santhor|磅湛、波萝勉交界一带|Between Kampong Cham and Prey Veng|105.20|11.95|chaktomuk,udong|十五至十六世纪多次作为王都。|A royal seat several times in the 15th–16th centuries.
+洛韦|Longvek|磅清扬省南部|Southern Kampong Chhnang|104.75|11.87|longvek|十六世纪的王都和商埠。|The 16th-century capital and market.
+乌栋|Oudong Meanchey|干拉省乌栋|Oudong, Kandal|104.74|11.82|udong,vietsiam,angduong,protect|十七至十九世纪王都，山上有王室佛塔。|Capital from the 17th to 19th century with royal stupas on the hill.
+普利安哥|Prey Nokor|越南胡志明市|Ho Chi Minh City, Vietnam|106.70|10.78|udong|原为高棉渔村与港口，后成为西贡。|A Khmer port that became Saigon.
+下高棉|Kampuchea Krom|越南湄公河三角洲|The Mekong Delta, Vietnam|105.75|10.00|udong,vietsiam|高棉人对三角洲的称呼，当地仍有上百万高棉族。今属越南。|The Khmer name for the delta, still home to over a million Khmer; it is part of Vietnam.
+湄公河口班迭密（河仙）|Peam (Banteay Meas)|越南河仙|Ha Tien, Vietnam|104.49|10.38|udong,vietsiam|十八世纪鄚氏经营的港口。|A port run by the Mac family in the 18th century.
+朔庄（克利昂）|Khleang|越南朔庄|Soc Trang, Vietnam|105.97|9.60|udong|高棉族聚居地。|Still a Khmer-populated town.
+金边南勇（茶荣）|Preah Trapeang|越南茶荣|Tra Vinh, Vietnam|106.34|9.93|udong|高棉古地名，保留许多佛寺。|A Khmer place with many temples.
+镇西城|Tran Tay Thanh|金边|Phnom Penh|104.90|11.55|vietsiam|越南吞并时期的行政名称。|The Vietnamese name during annexation.
+磅逊|Kompong Som|西哈努克市|Sihanoukville|103.53|10.63|sangkum,dk|1950年代建深水港后改以西哈努克命名。|Renamed for Sihanouk after the deep-water port was built.
+马德望|Battambang|马德望市|Battambang|103.20|13.10|vietsiam,protect,japan|曾长期由暹罗管辖。|Long under Siamese rule.
+拜林|Pailin|拜林省|Pailin Province|102.61|12.85|dk,prk,dual|宝石产区，红色高棉后期据点。|Gem country and a late Khmer Rouge base.
+安隆汶|Anlong Veng|奥多棉吉省安隆汶|Anlong Veng, Oddar Meanchey|104.08|14.23|dual,hunsen|红色高棉最后堡垒，波尔布特葬身处附近。|The last Khmer Rouge stronghold, where Pol Pot died.
+堆斯陵|Tuol Sleng (S-21)|吐斯廉屠杀博物馆|Tuol Sleng Genocide Museum|104.92|11.55|dk|前中学改成的监狱。|A school turned prison.
+钟邑|Choeung Ek|琼邑屠杀中心遗址|Choeung Ek Genocidal Center|104.90|11.48|dk|S-21受害者的处决地。|The killing field for S-21.
+云壤|Ream|西哈努克省云壤基地|Ream Naval Base|103.63|10.50|manet,hunsen|海军基地，扩建引发国际关注。|A naval base whose upgrade drew attention.

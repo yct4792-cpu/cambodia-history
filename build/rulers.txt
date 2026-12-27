@@ -1,0 +1,93 @@
+@funan
+混填|Huntian (Kaundinya)|50|90|中国史书说他从“徼外”乘船而来，娶当地女王柳叶，开创扶南王统。带有浓厚传说色彩。|Chinese records say he sailed in from abroad and married the local queen Liuye, founding the royal line. Largely legend.|a
+柳叶|Liuye (Soma)|40|60|传说中的扶南女王，中国史书称她“柳叶”，高棉传说中相当于龙女。|The legendary queen of Funan, the naga princess of Khmer tradition.|a
+范师蔓|Fan Shiman|200|225|被推举为王的将领，造大船渡海征服邻近小国，号“扶南大王”。|A general chosen as king who built large ships and subdued neighbouring states.|a
+范旃|Fan Zhan|225|244|范师蔓的外甥，篡位后遣使印度，并于243年向东吴进贡乐人和方物。|A nephew who seized the throne, sent an envoy to India and offered musicians to Wu in 243.|a
+范寻|Fan Xun|244|287|东吴使者康泰、朱应访问扶南时在位，晋初多次遣使。|King when the Wu envoys Kang Tai and Zhu Ying visited; sent missions to the Jin.|a
+竺旃檀|Zhu Zhantan (Chandana)|357|380|357年向东晋进贡驯象。名字显示可能来自印度或与印度有关。|Sent tame elephants to the Eastern Jin in 357; the name suggests an Indian link.|a
+憍陈如|Kaundinya II|400|434|《梁书》说他本是天竺婆罗门，即位后按印度制度改革。|The Book of Liang calls him an Indian brahmin who remade laws on Indian lines.|a
+持梨陀跋摩|Sri Indravarman|434|438|南朝宋时遣使进贡。|Sent missions to the Liu Song court.|a
+憍陈如阇耶跋摩|Kaundinya Jayavarman|478|514|484年遣僧人那伽仙向南齐上书，503年梁朝封他为“安南将军、扶南王”。|Sent the monk Nagasena to Qi in 484; the Liang named him King of Funan in 503.|a
+留陁跋摩|Rudravarman|514|550|扶南最后一位有记载的强势君主，多次向梁朝进贡。|The last strong king of Funan on record; sent several missions to Liang.|a
+@chenla
+拔婆跋摩一世|Bhavavarman I|550|600|真腊早期君主，向南扩张，进逼扶南。|An early Chenla king who pushed south against Funan.|a
+摩醯因陀罗跋摩|Mahendravarman (Citrasena)|600|616|原名质多斯那，在湄公河沿岸立下多处胜利碑。|Once called Citrasena; set up victory inscriptions along the Mekong.|a
+伊赏那跋摩一世|Isanavarman I|616|637|建都伊赏那城（三波坡雷古），616年遣使隋朝，基本吞并扶南。|Built Ishanapura (Sambor Prei Kuk), sent a mission to Sui in 616 and largely absorbed Funan.|a
+拔婆跋摩二世|Bhavavarman II|637|657|事迹留下的记载很少。|Little is recorded of him.|a
+阇耶跋摩一世|Jayavarman I|657|681|加强中央控制，是吴哥以前最有力的国王之一。|Tightened central control; one of the strongest kings before Angkor.|a
+阇耶提鞞女王|Queen Jayadevi|681|713|阇耶跋摩一世的继承人，碑铭里感叹时局艰难。|Successor of Jayavarman I; her inscription laments hard times.|a
+@split
+商菩跋摩|Sambhuvarman|716|730|水真腊时期的地方君主之一，与商菩补罗（桑博）一带有关。|A regional ruler of the Water Chenla era linked to Shambhupura (Sambor).|a
+罗贞陀罗跋摩一世|Rajendravarman I|730|770|八世纪的地方君主，记载很少。|An eighth-century regional ruler, little known.|a
+@found
+阇耶跋摩二世|Jayavarman II|802|835|802年在荔枝山宣告独立为“转轮圣王”，吴哥王朝的开创者。|Declared himself universal king on Phnom Kulen in 802; founder of Angkor.|a
+阇耶跋摩三世|Jayavarman III|835|877|二世之子，传说喜欢捕象。|His son, said to have loved hunting elephants.|a
+因陀罗跋摩一世|Indravarman I|877|889|建圣牛寺、巴孔寺和大型水池。|Built Preah Ko, the Bakong and a great reservoir.|
+耶输跋摩一世|Yasovarman I|889|910|迁都吴哥地区，建耶输陀罗补罗、巴肯山寺和东大水库。|Moved to Angkor, founding Yashodharapura with Phnom Bakheng and the East Baray.|
+曷利沙跋摩一世|Harshavarman I|910|923|耶输跋摩之子。|Son of Yasovarman.|a
+伊奢那跋摩二世|Isanavarman II|923|928|耶输跋摩另一子。|Another son of Yasovarman.|a
+@kohker
+阇耶跋摩四世|Jayavarman IV|928|941|在贡开建都，营建大型金字塔寺庙。|Ruled from Koh Ker and built its great pyramid.|
+曷利沙跋摩二世|Harshavarman II|941|944|阇耶跋摩四世之子，在位短。|Son of Jayavarman IV, briefly.|
+@angkor2
+罗贞陀罗跋摩二世|Rajendravarman II|944|968|还都吴哥，建东梅奔、比粒寺，攻打占婆。|Returned to Angkor, built East Mebon and Pre Rup, attacked Champa.|
+阇耶跋摩五世|Jayavarman V|968|1001|少年即位，在位期间学术兴盛，女王宫在此时建成供奉。|Came to the throne young; learning flourished and Banteay Srei was consecrated.|
+优陀耶迭多跋摩一世|Udayadityavarman I|1001|1002|在位仅数月。|Reigned only months.|a
+阇耶毗罗跋摩|Jayaviravarman|1002|1010|与苏利耶跋摩争位的国王。|Rival of Suryavarman for the throne.|a
+@surya1
+苏利耶跋摩一世|Suryavarman I|1002|1050|经内战夺位，约1010年控制吴哥；扩张到湄南河流域。|Won a civil war, held Angkor by about 1010 and reached the Chao Phraya basin.|a
+优陀耶迭多跋摩二世|Udayadityavarman II|1050|1066|建巴方寺和西梅奔，完善西大水库。|Built the Baphuon and West Mebon and completed the West Baray.|
+曷利沙跋摩三世|Harshavarman III|1066|1080|任内多次叛乱，并与占婆交战。|Faced revolts and war with Champa.|a
+@surya2
+阇耶跋摩六世|Jayavarman VI|1080|1107|出身摩醯陀罗补罗家族，开启新王系。|Founder of the Mahidharapura line.|a
+陀罗尼因陀罗跋摩一世|Dharanindravarman I|1107|1113|六世之兄，后被苏利耶跋摩二世推翻。|His elder brother, overthrown by Suryavarman II.|a
+苏利耶跋摩二世|Suryavarman II|1113|1150|建造吴哥窟，遣使宋朝，对占婆、大越用兵。|Builder of Angkor Wat; sent missions to Song China and warred with Champa and Dai Viet.|a
+陀罗尼因陀罗跋摩二世|Dharanindravarman II|1150|1160|阇耶跋摩七世之父，是否真正掌权有争议。|Father of Jayavarman VII; how far he ruled is debated.|a
+耶输跋摩二世|Yasovarman II|1160|1165|被大臣推翻。|Overthrown by an official.|a
+特里布婆那迭多跋摩|Tribhuvanadityavarman|1165|1177|篡位者，占婆攻破吴哥时被杀。|A usurper, killed when the Chams took Angkor.|a
+@j7
+阇耶跋摩七世|Jayavarman VII|1181|1218|赶走占婆人，建吴哥通王城、巴戎寺，广设医院驿站。|Drove out the Chams, built Angkor Thom and the Bayon, founded hospitals and rest houses.|a
+@lateang
+因陀罗跋摩二世|Indravarman II|1218|1243|停止对占婆的占领。|Gave up the hold on Champa.|a
+阇耶跋摩八世|Jayavarman VIII|1243|1295|信奉湿婆，佛像多被改凿；后被女婿取代。|A Shaivite in whose time many Buddha images were recut; replaced by his son-in-law.|a
+因陀罗跋摩三世|Indravarman III (Srindravarman)|1295|1308|周达观访问时的国王，支持上座部佛教。|King during Zhou Daguan's visit; favoured Theravada.|a
+因陀罗阇耶跋摩|Srindrajayavarman|1308|1327|吴哥后期君主。|A late Angkorian king.|a
+阇耶跋摩九世|Jayavarman Paramesvara|1327|1336|吴哥碑铭中最后一位国王，此后只能靠后世编年史。|The last king named in Angkor inscriptions; later rulers come from chronicles.|a
+蓬黑阿·亚特|Ponhea Yat (Borom Reachea)|1431|1463|晚期编年史称他放弃吴哥、定都金边。年代各家不同。|Chronicles say he left Angkor and settled at Phnom Penh; dates differ.|a
+@chaktomuk
+法王罗阇提罗阇|Dharmaraja (Thommo Reachea I)|1476|1504|金边时期的国王，年代有两说。|A Phnom Penh era king; sources give two sets of dates.|a
+室利·苏昆陀|Srei Sukonthor|1504|1512|传说中的“苏昆陀王”，被臣下干所害。|King of popular legend, brought down by Kan.|a
+干|Kan|1512|1525|出身低微的篡位者，一度控制王国大部。|A commoner who seized the throne and held much of the country.|a
+@longvek
+安赞一世|Ang Chan I|1516|1566|平定干的势力，建都洛韦，反击暹罗。|Defeated Kan, built Longvek and struck back at Siam.|a
+巴隆·罗阇一世|Borom Reachea I|1566|1576|趁暹罗衰弱向西进攻。|Attacked westward while Siam was weak.|a
+萨塔一世|Satha I|1576|1594|向西班牙人求援；洛韦在他任内陷落。|Sought Spanish help; Longvek fell in his time.|a
+@udong
+普里阿·罗摩一世|Ream Chung Prey|1594|1596|洛韦陷落后在斯雷桑托称王。|Took power at Srei Santhor after Longvek fell.|a
+斯雷·索里约波|Srei Soriyopear|1603|1618|从暹罗回国即位，恢复秩序。|Returned from Siam and restored order.|a
+吉·哲塔二世|Chey Chettha II|1618|1627|定都乌栋，娶阮主之女，允许越南人在普利安哥设关。|Made Oudong the capital, married a Nguyen princess and let Vietnam open customs posts at Prey Nokor.|a
+罗摩提婆帝一世|Ramathipadi I (Ponhea Chan)|1642|1658|改奉伊斯兰教，1643至1644年与荷兰东印度公司冲突。|Converted to Islam; clashed with the Dutch East India Company in 1643–44.|a
+巴隆·罗阇五世|Ang Sur|1659|1672|在阮主军队支持下即位。|Came to the throne with Nguyen backing.|a
+吉·哲塔四世|Chey Chettha IV|1675|1706|多次退位又复位。|Abdicated and returned several times.|a
+托摩·罗阇二世|Thommo Reachea II|1706|1747|十八世纪前期几度在位，中间被安恩、萨塔二世取代。|Held the throne three times in the early 18th century, between other claimants.|a
+乌迭二世|Outey II|1758|1775|依靠阮主保护在位，湄公河三角洲最后部分在此前后归越南。|Ruled under Nguyen protection as the last delta lands passed to Vietnam.|a
+安农二世|Ang Non II|1775|1779|亲越南势力下台后即位，后在政变中被杀。|Killed in a coup.|a
+@vietsiam
+安恩|Ang Eng|1794|1796|幼年流亡曼谷，1794年回国复位。|Grew up in exile in Bangkok and returned in 1794.|
+安赞二世|Ang Chan II|1806|1835|在暹越之间周旋，晚年依靠越南。|Balanced between Siam and Vietnam, later leaning on Vietnam.|
+梅女王|Queen Ang Mey|1835|1847|越南扶立，实权在越南官员手中；中间一度被废。|Set up by Vietnam, whose officials held real power; removed for a time.|a
+@angduong
+安东|Ang Duong|1848|1860|暹越共同承认的国王，战后复兴的代表。|Recognised by both neighbours; the king of the recovery.|
+@protect
+诺罗敦|Norodom|1860|1904|1863年接受法国保护，1866年迁都金边。|Accepted French protection in 1863 and moved to Phnom Penh in 1866.||b1834|d1904
+西索瓦|Sisowath|1904|1927|诺罗敦的弟弟，与法国合作。|Norodom's half-brother, cooperative with France.||b1840|d1927
+西索瓦·莫尼旺|Sisowath Monivong|1927|1941|西索瓦之子，在位时出现民族意识萌芽。|Sisowath's son; national feeling stirred in his reign.||b1875|d1941
+@japan
+诺罗敦·西哈努克（第一次在位）|Norodom Sihanouk (first reign)|1941|1955|18岁即位，1953年领导取得独立，1955年让位给父亲。|Crowned at 18, won independence in 1953 and abdicated to his father in 1955.||b1922|d2012
+@sangkum
+诺罗敦·苏拉玛里特|Norodom Suramarit|1955|1960|西哈努克之父。|Sihanouk's father.||b1896|d1960
+西索瓦·哥沙曼王后|Queen Sisowath Kossamak|1960|1970|作为王位象征，国家元首由西哈努克担任。|Stood as symbol of the throne while Sihanouk was head of state.||b1904|d1975
+@dual
+诺罗敦·西哈努克（第二次在位）|Norodom Sihanouk (second reign)|1993|2004|王国恢复后重新登基，2004年因健康原因退位。|Returned as king when the monarchy was restored and abdicated in 2004 on health grounds.||b1922|d2012
+@manet
+诺罗敦·西哈莫尼|Norodom Sihamoni|2004||现任国王，曾长期在捷克和法国学习舞蹈。2026年在北京接受前列腺癌治疗后回国。|The reigning king, trained as a dancer in Prague and Paris. He returned in 2026 after treatment for prostate cancer in Beijing.||b1953
